@@ -1,0 +1,5 @@
+*.parquet
+*.csv
+sessions.py
+__pycache__/
+.ipynb_checkpoints/
